@@ -12,19 +12,19 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🎓 **PhD, Computational Data Science & Engineering**, North Carolina A&T State University. My dissertation, *Subsampling Big Data for Tree-Based Learning Algorithms*, compared seven alternatives to simple random sampling, including leverage-based methods I adapted for tree models, for Random Forest and Gradient Boosting, measuring prediction error, consistency, variability and training time.
-- 🏦 **Data Science Associate at JPMorgan Chase** (Workforce Planning, Consumer & Community Banking). I build and evaluate forecasting models for call-centre wait times using Python, SQL and time-series data.
-- 👩‍🏫 **20+ years teaching mathematics and statistics**, including as an Associate Professor. I turn complex models into clear decisions for non-technical audiences.
-- 🤖 **Current focus:** applying ML and Generative AI to insurance and risk: actuarial frequency modelling, document intelligence (OCR + LLMs), LLM evaluation and prompt engineering.
-- 💬 **Ask me about:** Random Forest and Gradient Boosting, subsampling big data, forecasting, model interpretability, teaching statistics.
+- **PhD, Computational Data Science & Engineering**, North Carolina A&T State University. My dissertation, *Subsampling Big Data for Tree-Based Learning Algorithms*, compared seven alternatives to simple random sampling, including leverage-based methods I adapted for tree models, for Random Forest and Gradient Boosting, measuring prediction error, consistency, variability and training time.
+- **Data Science Associate at JPMorgan Chase** (Workforce Planning, Consumer & Community Banking). I build and evaluate forecasting models for call-centre wait times using Python, SQL and time-series data.
+- **20+ years teaching mathematics and statistics**, including as an Associate Professor. I turn complex models into clear decisions for non-technical audiences.
+- **Current focus:** applying ML and Generative AI to insurance and risk: actuarial frequency modelling, document intelligence (OCR + LLMs), LLM evaluation and prompt engineering.
+- **Ask me about:** Random Forest and Gradient Boosting, subsampling big data, forecasting, model interpretability, teaching statistics.
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
-### 🚗 [claims-frequency-model](https://github.com/nicoleddean1-boop/claims-frequency-model) · 🚧 In progress
+### [claims-frequency-model](https://github.com/nicoleddean1-boop/claims-frequency-model) (in progress)
 
 Insurance claim-frequency modelling: an actuarial Poisson GLM vs gradient boosting, plus a big-data subsampling study.
 
@@ -35,7 +35,7 @@ Insurance claim-frequency modelling: an actuarial Poisson GLM vs gradient boosti
 
 `Python` `scikit-learn` `LightGBM` `Optuna` `SHAP` `FastAPI` `Docker` `pytest`
 
-### 🩺 uw-doc-assistant · 🚧 Coming soon
+### uw-doc-assistant (coming soon)
 
 A GenAI assistant that turns medical reports into structured underwriting facts, with page citations.
 
@@ -45,15 +45,15 @@ A GenAI assistant that turns medical reports into structured underwriting facts,
 
 `Python` `LLM APIs` `Prompt Engineering` `Pydantic` `Tesseract OCR` `Presidio` `Streamlit` `Docker`
 
-### 📊 PhD Research: Subsampling Big Data for Tree-Based Learning
+### PhD Research: Subsampling Big Data for Tree-Based Learning
 
 Compared Random Forest and Gradient Boosting trained on eight subsampling designs (simple random sampling plus seven alternatives) against full datasets, on 1M simulated observations and 5.6M real flight records, measuring the trade-off between prediction error, stability and training time.
 
 ---
 
-## 🔧 Skills & Tools
+## Skills & Tools
 
-### 💻 Languages
+### Languages
 
 <div align="center">
   <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="55" height="55"/></a>
@@ -61,7 +61,7 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuresqldatabase/azuresqldatabase-original.svg" title="SQL" alt="SQL" width="55" height="55"/></a>
 </div>
 
-### 📚 Data Science & ML
+### Data Science & ML
 
 <div align="center">
   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" title="pandas" alt="pandas" width="55" height="55"/></a>
@@ -82,7 +82,7 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
   <img src="https://img.shields.io/badge/Seaborn-0B5D4B?style=flat" alt="Seaborn"/>
 </p>
 
-### 🤖 Generative AI
+### Generative AI
 
 <p align="center">
   <img src="https://img.shields.io/badge/LLM_APIs-FF6F59?style=flat" alt="LLM APIs"/>
@@ -94,7 +94,7 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
   <img src="https://img.shields.io/badge/GitHub_Copilot-FF6F59?style=flat" alt="GitHub Copilot"/>
 </p>
 
-### 🛠️ Engineering & Tools
+### Engineering & Tools
 
 <div align="center">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="55" height="55"/></a>
@@ -107,7 +107,7 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
 
 ---
 
-## 💼 Experience at a Glance
+## Experience at a Glance
 
 | Role | Organisation | Years |
 |---|---|---|
@@ -118,24 +118,24 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
 
 ---
 
-## 🤝 Connect with Me
+## Connect with Me
 
 <p align="center">
   <a href="https://linkedin.com/in/dr-nicole-dean" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" style="height: 3rem; width: 3rem;"></a>&nbsp;
   <a href="mailto:nicoled.dean1@gmail.com"><img src="https://img.icons8.com/?size=100&id=37246&format=png&color=000000" alt="Email" style="height: 3rem; width: 3rem;"></a>
 </p>
 
-<p align="center">📧 nicoled.dean1@gmail.com</p>
+<p align="center">nicoled.dean1@gmail.com</p>
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=nicoleddean1-boop&theme=tokyonight&hide_border=true" width="49%" alt="GitHub streak"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nicoleddean1-boop&layout=compact&theme=tokyonight&hide_border=true" width="40%" alt="Top languages"/>
 </p>
 
-## 📊 Contribution Graph
+## Contribution Graph
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=nicoleddean1-boop&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph"/>
