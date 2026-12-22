@@ -15,7 +15,7 @@
 ## About Me
 
 - **PhD, Computational Data Science & Engineering**, North Carolina A&T State University. My dissertation, *Subsampling Big Data for Tree-Based Learning Algorithms*, compared seven alternatives to simple random sampling, including leverage-based methods I adapted for tree models, for Random Forest and Gradient Boosting, measuring prediction error, consistency, variability and training time.
-- **Data Science Associate at JPMorgan Chase** (Workforce Planning, Consumer & Community Banking). I build and evaluate forecasting models for call-centre wait times using Python, SQL and time-series data.
+- **Data Science Associate at JPMorgan Chase** (Workforce Planning, Consumer & Community Banking). I build and evaluate forecasting models for call center wait times using Python, SQL and time-series data.
 - **20+ years teaching mathematics and statistics**, including as an Associate Professor. I turn complex models into clear decisions for non-technical audiences.
 - **Current focus:** applying ML and Generative AI to insurance and risk: actuarial frequency modelling, document intelligence (OCR + LLMs), LLM evaluation and prompt engineering.
 - **Ask me about:** Random Forest and Gradient Boosting, subsampling big data, forecasting, model interpretability, teaching statistics.
