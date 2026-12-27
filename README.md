@@ -2,7 +2,7 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Hi,+I'm+Dr.+Nicole+Dean;Data+Scientist+%7C+PhD+in+Computational+Data+Science;Tree-Based+ML+%E2%80%A2+Forecasting+%E2%80%A2+Generative+AI&center=true&size=28&width=760&height=50&color=0B5D4B" alt="Typing intro" /></a>
 </h1>
 
-<h3 align="center">Data Scientist with a PhD and 4+ years in industry. I build predictive models, forecasting systems and GenAI applications, and I explain them so business teams can act on them.</h3>
+<h3 align="center">Data Scientist with a PhD. I build predictive models, forecasting systems and GenAI applications, and I explain them so business teams can act on them.</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/dr-nicole-dean"><img src="https://img.shields.io/badge/LinkedIn-dr--nicole--dean-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -15,35 +15,36 @@
 ## About Me
 
 - **PhD, Computational Data Science & Engineering**, North Carolina A&T State University. My dissertation, *Subsampling Big Data for Tree-Based Learning Algorithms*, compared seven alternatives to simple random sampling, including leverage-based methods I adapted for tree models, for Random Forest and Gradient Boosting, measuring prediction error, consistency, variability and training time.
-- **Data Science Associate at JPMorgan Chase** (Workforce Planning, Consumer & Community Banking). I build and evaluate forecasting models for call center wait times using Python, SQL and time-series data.
-- **20+ years teaching mathematics and statistics**, including as an Associate Professor. I turn complex models into clear decisions for non-technical audiences.
-- **Current focus:** applying ML and Generative AI to insurance and risk: actuarial frequency modelling, document intelligence (OCR + LLMs), LLM evaluation and prompt engineering.
+- **Data Scientist at JPMorgan Chase** (Workforce Planning, Consumer & Community Banking). I produce quarterly call-center wait-time predictions for the forecasting team, building and evaluating the underlying models with Python, SQL and time-series data.
+- **Many years teaching mathematics and statistics** at college level, including as an Associate Professor. I turn complex models into clear decisions for non-technical audiences.
+- **Current focus:** applying ML and Generative AI to insurance and risk: actuarial frequency modeling, document intelligence (OCR + LLMs), LLM evaluation and prompt engineering.
 - **Ask me about:** Random Forest and Gradient Boosting, subsampling big data, forecasting, model interpretability, teaching statistics.
 
 ---
 
 ## Featured Projects
 
-### [claims-frequency-model](https://github.com/nicoleddean1-boop/claims-frequency-model) (in progress)
+### [claims-frequency-model](https://github.com/nicoleddean1-boop/claims-frequency-model) · [Live demo](https://claims-frequency-model.streamlit.app/)
 
-Insurance claim-frequency modelling: an actuarial Poisson GLM vs gradient boosting, plus a big-data subsampling study.
+Insurance claim-frequency modeling: an actuarial Poisson GLM vs gradient boosting, plus a big-data subsampling study from my PhD. Public data (678,013 French motor policies, 95% with no claim).
 
-- Poisson GLM with exposure, compared against LightGBM on 678k motor-insurance policies (freMTPL2).
-- Evaluated with Poisson deviance, Gini / Lorenz curves and calibration, not accuracy.
-- Subsampling experiment from my PhD research: how much data does a GBM really need to match full-data performance?
-- Planned: SHAP interpretability, a fairness ablation, a model card, a FastAPI service and Docker.
+- On a 169,504-policy hold-out, Optuna-tuned LightGBM raised Gini from 0.279 to 0.349 over an exposure-weighted Poisson GLM, and deviance explained from 5.1% to 9.3% (paired-bootstrap 95% CI for the gain: [0.024, 0.028]).
+- Predictions calibrated within 5.4% in every risk decile (top decile: 0.318 predicted vs 0.319 observed claims per year).
+- Subsampling: inverse-probability-weighted balanced sampling reached Gini 0.336 on 25% of the data (full data: 0.343) in about a quarter of the training time; unweighted, it overpredicted claims 3.6×.
+- SHAP interpretation, a fairness ablation (Gini 0.316 with no location features, above the full GLM), a model card, 34 tests with GitHub Actions CI, and a FastAPI service.
 
-`Python` `scikit-learn` `LightGBM` `Optuna` `SHAP` `FastAPI` `Docker` `pytest`
+`Python` `scikit-learn` `LightGBM` `Optuna` `SHAP` `FastAPI` `Streamlit` `pytest`
 
-### uw-doc-assistant (coming soon)
+### [uw-doc-assistant](https://github.com/nicoleddean1-boop/uw-doc-assistant) · [Live demo](https://uw-doc-assistant.streamlit.app/)
 
-A GenAI assistant that turns medical reports into structured underwriting facts, with page citations.
+A GenAI assistant that turns synthetic medical reports, including scans, into structured underwriting facts (each with a quote and page number) and a five-bullet cited summary. Synthetic data only.
 
-- OCR → PII redaction → LLM structured extraction (Pydantic schema) → summary with citations → risk-flag rules.
-- Evaluation harness: field-level precision/recall/F1, a hallucination (grounding) check, and a prompt A/B test (zero-shot vs few-shot vs chain-of-thought).
-- Built on synthetic documents only, with privacy-by-design redaction (GDPR).
+- Pipeline: OCR (Tesseract) → PII redaction (Presidio) → LLM extraction with a Pydantic schema at temperature 0 → rules layer for risk flags.
+- Evaluation harness: field-level precision/recall/F1, a grounding check for hallucinations, a paired-bootstrap prompt A/B test, run-to-run consistency and a hand-checked LLM-as-judge.
+- On 15 reports (171 facts): F1 0.994 with 0% hallucinated facts; the best prompt's +0.006 F1 margin was not significant (95% CI [0.000, 0.015]), and temperature 0 still changed 1 of 15 outputs.
+- OCR preprocessing cut scan errors from 26.9% to 1.7%; redaction removed 99.5% of identifiers on 30 unseen documents and kept 100% of clinical text; 88 mocked-LLM tests in CI; total LLM cost about $0.44.
 
-`Python` `LLM APIs` `Prompt Engineering` `Pydantic` `Tesseract OCR` `Presidio` `Streamlit` `Docker`
+`Python` `LLM APIs` `Prompt Engineering` `Pydantic` `Tesseract OCR` `Presidio` `Streamlit` `pytest`
 
 ### PhD Research: Subsampling Big Data for Tree-Based Learning
 
@@ -99,7 +100,6 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
 <div align="center">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="55" height="55"/></a>
   <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="55" height="55"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="55" height="55"/></a>
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="55" height="55"/></a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="55" height="55"/></a>
   <a href="https://www.microsoft.com/power-platform/products/power-bi" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/color/96/power-bi.png" title="Power BI" alt="Power BI" width="55" height="55"/></a>
@@ -109,11 +109,11 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
 
 ## Experience at a Glance
 
-| Role | Organisation | Years |
+| Role | Organization | Years |
 |---|---|---|
-| Data Science Associate, Workforce Planning | JPMorgan Chase | 2022 – present |
+| Data Scientist, Workforce Planning | JPMorgan Chase | 2022 – present |
 | Associate Professor of Mathematics | Livingstone College | 2014 – 2022 |
-| Mathematics / Statistics Instructor (Adjunct) | Central Piedmont CC, Wingate University, Rowan-Cabarrus CC | 2012 – present |
+| Mathematics / Statistics Instructor (Adjunct) | Central Piedmont CC, Wingate University, Rowan-Cabarrus CC | 2012 – 2021 |
 | Data Science Intern | US Army Engineer Research & Development Center | 2016 – 2017 |
 
 ---
