@@ -42,9 +42,9 @@ A GenAI assistant that turns synthetic medical reports, including scans, into st
 - Pipeline: OCR (Tesseract) → PII redaction (Presidio) → LLM extraction with a Pydantic schema at temperature 0 → rules layer for risk flags.
 - Evaluation harness: field-level precision/recall/F1, a grounding check for hallucinations, a paired-bootstrap prompt A/B test, run-to-run consistency and a hand-checked LLM-as-judge.
 - On 15 reports (171 facts): F1 0.994 with 0% hallucinated facts; the best prompt's +0.006 F1 margin was not significant (95% CI [0.000, 0.015]), and temperature 0 still changed 1 of 15 outputs.
-- OCR preprocessing cut scan errors from 26.9% to 1.7%; redaction removed 99.5% of identifiers on 30 unseen documents and kept 100% of clinical text; 88 mocked-LLM tests in CI; total LLM cost about $0.44.
+- OCR preprocessing cut scan errors from 26.9% to 1.7%; redaction removed 99.5% of identifiers on 30 unseen documents and kept 100% of clinical text; containerized with Docker; 88 mocked-LLM tests in CI; total LLM cost about $0.44.
 
-`Python` `LLM APIs` `Prompt Engineering` `Pydantic` `Tesseract OCR` `Presidio` `Streamlit` `pytest`
+`Python` `LLM APIs` `Prompt Engineering` `Pydantic` `Tesseract OCR` `Presidio` `Streamlit` `Docker` `pytest`
 
 ### PhD Research: Subsampling Big Data for Tree-Based Learning
 
