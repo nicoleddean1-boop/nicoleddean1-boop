@@ -31,9 +31,9 @@ Insurance claim-frequency modeling: an actuarial Poisson GLM vs gradient boostin
 - On a 169,504-policy hold-out, Optuna-tuned LightGBM raised Gini from 0.279 to 0.349 over an exposure-weighted Poisson GLM, and deviance explained from 5.1% to 9.3% (paired-bootstrap 95% CI for the gain: [0.024, 0.028]).
 - Predictions calibrated within 5.4% in every risk decile (top decile: 0.318 predicted vs 0.319 observed claims per year).
 - Subsampling: inverse-probability-weighted balanced sampling reached Gini 0.336 on 25% of the data (full data: 0.343) in about a quarter of the training time; unweighted, it overpredicted claims 3.6×.
-- SHAP interpretation, a fairness ablation (Gini 0.316 with no location features, above the full GLM), a model card, 34 tests with GitHub Actions CI, and a FastAPI service.
+- SHAP interpretation, a fairness ablation (Gini 0.316 with no location features, above the full GLM), a model card, 34 tests with GitHub Actions CI, and a FastAPI service containerized with Docker.
 
-`Python` `scikit-learn` `LightGBM` `Optuna` `SHAP` `FastAPI` `Streamlit` `pytest`
+`Python` `scikit-learn` `LightGBM` `Optuna` `SHAP` `FastAPI` `Docker` `Streamlit` `pytest`
 
 ### [uw-doc-assistant](https://github.com/nicoleddean1-boop/uw-doc-assistant) · [Live demo](https://uw-doc-assistant.streamlit.app/)
 
@@ -100,6 +100,7 @@ Compared Random Forest and Gradient Boosting trained on eight subsampling design
 <div align="center">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="55" height="55"/></a>
   <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="55" height="55"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="55" height="55"/></a>
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="55" height="55"/></a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="55" height="55"/></a>
   <a href="https://www.microsoft.com/power-platform/products/power-bi" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/color/96/power-bi.png" title="Power BI" alt="Power BI" width="55" height="55"/></a>
